@@ -1,0 +1,6 @@
+# prog, est_proxy, actual_size, actual_hours
+3,100,248,5.0
+4,50,40,2.0
+5,120,148,4.0
+6,150,175,5.0
+XK_PROG7=160
